@@ -185,8 +185,8 @@ footer{padding:70px 0 30px}
   .tag-price{right:4%;top:0}
 }
 @media (max-width:760px){
-  .links{position:fixed;inset:70px 0 auto 0;flex-direction:column;gap:0;background:var(--paper);padding:.5rem 4% 1rem;border-bottom:1px solid var(--line);transform:translateY(-120%);transition:transform .35s}
-  .links.open{transform:none}
+  .links{position:fixed;inset:70px 0 auto 0;flex-direction:column;gap:0;background:var(--paper);padding:.5rem 4% 1rem;border-bottom:1px solid var(--line);transform:translateY(-120%);transition:transform .35s,visibility .35s;visibility:hidden}
+  .links.open{transform:none;visibility:visible}
   .links li a{display:block;padding:1rem 0;border-bottom:1px solid var(--line);font-size:1.05rem}
   .links a::after{display:none}
   .burger{display:block}
